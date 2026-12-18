@@ -3,50 +3,50 @@
 <desc id="description">Portrait of Hamid wearing headphones, rendered entirely in ASCII characters, followed by a terminal-style summary of his work in robotics and applied AI.</desc>
 <rect width="1000" height="494" fill="#ffffff"/>
 <g font-family="DejaVu Sans Mono, Consolas, monospace" style="white-space:pre;font-variant-ligatures:none">
-<text x="14" y="32.0" font-size="8.8" fill="#202630" xml:space="preserve"></text>
-<text x="14" y="41.269999999999996" font-size="8.8" fill="#202630" xml:space="preserve">                               ..:!++++!;;;;++;.</text>
-<text x="14" y="50.54" font-size="8.8" fill="#202630" xml:space="preserve">                          ,;+rxXXXXaMHhMHHhaoohhXr!,</text>
-<text x="14" y="59.81" font-size="8.8" fill="#202630" xml:space="preserve">                       !sXoahaXhhoahhM#BHB#&amp;#HMMaMMHa;</text>
-<text x="14" y="69.08" font-size="8.8" fill="#202630" xml:space="preserve">                    !oHHHBMhhMhhaHMhaMMhMBBHBBMHBMXXHhi: .</text>
-<text x="14" y="78.35" font-size="8.8" fill="#202630" xml:space="preserve">                   !H@BH##BBB@&amp;BH###&amp;BMMMMBB&amp;#aMoM&amp;hshBai.,</text>
-<text x="14" y="87.62" font-size="8.8" fill="#202630" xml:space="preserve">                  !M@BH&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;#BHHB&amp;&amp;###&amp;&amp;&amp;&amp;xaBa#@&amp;oaBHo:;.</text>
-<text x="14" y="96.89" font-size="8.8" fill="#202630" xml:space="preserve">                 ;M@&amp;#&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;#BBHHHHHBBB##BBMMH&amp;@@MXB@x,,</text>
-<text x="14" y="106.16" font-size="8.8" fill="#202630" xml:space="preserve">                .x&amp;@B&amp;&amp;&amp;&amp;#&amp;&amp;#BMaoXxXXxxxXXXah#&amp;#&amp;BHHM#@Ho&amp;&amp;;.</text>
-<text x="14" y="115.42999999999999" font-size="8.8" fill="#202630" xml:space="preserve">                :h@&amp;B&amp;&amp;##&amp;BhXsrriirrrrrrrrsxoM##&amp;#&amp;BHB@@hH@a .</text>
-<text x="14" y="124.69999999999999" font-size="8.8" fill="#202630" xml:space="preserve">                +B@@###&amp;@HaxssssrssxxssriirsxXh&amp;&amp;&amp;&amp;&amp;&amp;#&amp;@&amp;a&amp;B</text>
-<text x="14" y="133.97" font-size="8.8" fill="#202630" xml:space="preserve">                rBBHh##&amp;&amp;asrrirssrr+!!;;;;;+sssM@@&amp;&amp;@&amp;&amp;@@MHX.</text>
-<text x="14" y="143.24" font-size="8.8" fill="#202630" xml:space="preserve">                :rXXa##@Bii!:::;;!!!isXoaaaxrrsxM&amp;@&amp;&amp;&amp;&amp;#h#Hr  .</text>
-<text x="14" y="152.51" font-size="8.8" fill="#202630" xml:space="preserve">                 +B@@B#@hrMhMMai;+isoH#&amp;BHHhaorsoH@&amp;&amp;&amp;@MXMsMX, .</text>
-<text x="14" y="161.78" font-size="8.8" fill="#202630" xml:space="preserve">                  ;h&amp;&amp;B@#HaMMB&amp;Bs;!xHHMxa#BBaXsrxa@@@@@HBhrH@#:</text>
-<text x="14" y="171.04999999999998" font-size="8.8" fill="#202630" xml:space="preserve">                   ,rB#&amp;@isMxH&amp;h;:;ioM#haMaaxirsrx&amp;@@&amp;&amp;#&amp;#B&amp;#@X .</text>
-<text x="14" y="180.32" font-size="8.8" fill="#202630" xml:space="preserve">                     +M&amp;@+sXxaMr.;+!!+sXXsi;:;;+riH@&amp;#&amp;&amp;&amp;&amp;&amp;##@o .</text>
-<text x="14" y="189.59" font-size="8.8" fill="#202630" xml:space="preserve">                      rB@r!issr!::;;+!;:::,:;!;+rih@###&amp;&amp;&amp;&amp;&amp;#@x .</text>
-<text x="14" y="198.85999999999999" font-size="8.8" fill="#202630" xml:space="preserve">                      .s&amp;i;++!i;,;;:;iri!;:;!+rrssa@##&amp;&amp;&amp;@&amp;#&amp;&amp;,</text>
-<text x="14" y="208.13" font-size="8.8" fill="#202630" xml:space="preserve">                       .ox:!!;!rirMBHX+ir+!!+sXxxso@&amp;&amp;&amp;&amp;&amp;&amp;@@&amp;i</text>
-<text x="14" y="217.39999999999998" font-size="8.8" fill="#202630" xml:space="preserve">                        ;X;!;rXHHMMaaooXxXsirsXsxso@&amp;&amp;&amp;@@@&amp;a;</text>
-<text x="14" y="226.67" font-size="8.8" fill="#202630" xml:space="preserve">                         !!:sahXsxxxxxaMhXxrsxxssso&amp;@@@@&amp;a!,,</text>
-<text x="14" y="235.94" font-size="8.8" fill="#202630" xml:space="preserve">                          ,,+XoxxsrsxXxxsxsxXXxXXxhhHM!r!,,,</text>
-<text x="14" y="245.20999999999998" font-size="8.8" fill="#202630" xml:space="preserve">                            ,iiisaMMaxr+xaoXXXXxohar!.   .</text>
-<text x="14" y="254.48" font-size="8.8" fill="#202630" xml:space="preserve">                             ;srrXoXi!+roaXsxXohhXsi,</text>
-<text x="14" y="263.75" font-size="8.8" fill="#202630" xml:space="preserve">                            ,iXoxiiirsxahaaaaMHairx+.</text>
-<text x="14" y="273.02" font-size="8.8" fill="#202630" xml:space="preserve">                            !MHoXXooaHHHBBHHHhx++is+</text>
-<text x="14" y="282.28999999999996" font-size="8.8" fill="#202630" xml:space="preserve">                    .,:;!irxaHB&amp;MohMMaahhhhoxr+!++is;!;,,..</text>
-<text x="14" y="291.56" font-size="8.8" fill="#202630" xml:space="preserve">              ,;+sXahMHB######H@M:+!!+irrsxr!++!!!!+oa!;!!!!;.</text>
-<text x="14" y="300.83" font-size="8.8" fill="#202630" xml:space="preserve">        .,  .oH#&amp;@@@@&amp;@&amp;####B#@@@!i!+riiii+!!!!!!!!;oorr+++!;</text>
-<text x="14" y="310.09999999999997" font-size="8.8" fill="#202630" xml:space="preserve">     .:+xx   #@@@&amp;&amp;&amp;&amp;&amp;&amp;&amp;###&amp;BB@#H+++!++!+!;;!!!!!!;+Xxxsi!isoaoXXxxs+;,</text>
-<text x="14" y="319.37" font-size="8.8" fill="#202630" xml:space="preserve">   ,,.,::;irrH&amp;@@@@@@@@@@&amp;&amp;Bhxs!sr!!;;!!!;;;!!!!!!iXXsrr+;!+ixM&amp;@@&amp;Bhor:</text>
-<text x="14" y="328.64" font-size="8.8" fill="#202630" xml:space="preserve">  .:!:;!!!ixxxXsrxssxxrri!!!+sriBH:+;;;!;;;!++++rXoXsiii;;;::,:;rhHHhos+,</text>
-<text x="14" y="337.90999999999997" font-size="8.8" fill="#202630" xml:space="preserve">  .:!!!+rsxxXahMx:,,,:,,:;+sXriX&amp;&amp;+!+!!!!!+iirxXoXsi+i+::::,,,,   ,!+rr+:.</text>
-<text x="14" y="347.18" font-size="8.8" fill="#202630" xml:space="preserve">  .,;+rxoaMHB&amp;Hr;!i+iiirsxXXisra##X+i+i++rxXXXXsr+!!i!:::::,..,;i+;,. .::.</text>
-<text x="14" y="356.45" font-size="8.8" fill="#202630" xml:space="preserve">  .,;!+rsXohhr,:irrirrsssxxirxiXooXxxxxxXXXxsri!!!++;,:::,,,:+ss+,,,,..  .</text>
-<text x="14" y="365.71999999999997" font-size="8.8" fill="#202630" xml:space="preserve">  .,:;!+irxr;:;irrrrrrsssr!isi+rsssxxsssrrii++!!!!!;:!!:,,:!rxi,.,,,,...</text>
-<text x="14" y="374.99" font-size="8.8" fill="#202630" xml:space="preserve">  .,:;!+ri;:!+!+iiiiiri++;+ii+;+iii++++++++!!;!!;;::;!!::;!rr:.,:,,,,...</text>
-<text x="14" y="384.26" font-size="8.8" fill="#202630" xml:space="preserve">  ...,,::.:!!;!!+++++!;;:!+++!;!!!!!!!!!;;;:;;:;;:,:;;;:;;ii,.,,,,,,...</text>
-<text x="14" y="393.53" font-size="8.8" fill="#202630" xml:space="preserve">        .,,;::;;;;;;;:::;!;;;::;::;;;;;:::,::::::.::::,::!!.....,,,....</text>
-<text x="14" y="402.79999999999995" font-size="8.8" fill="#202630" xml:space="preserve">       ....,,:::::::,,,:::::,,,,,::::,,,,,,,,,,,.,,,,,,,:;.....,,,....</text>
-<text x="14" y="412.07" font-size="8.8" fill="#202630" xml:space="preserve">      ..,,,.,,,,,,,,..,,,,.....,.,,.....................:,.........</text>
-<text x="14" y="421.34" font-size="8.8" fill="#202630" xml:space="preserve">        ............ ....... ........    .....  ...............</text>
-<text x="14" y="430.60999999999996" font-size="8.8" fill="#202630" xml:space="preserve"></text>
+<text x="14" y="34.0" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000"></text>
+<text x="14" y="43.4" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000"></text>
+<text x="14" y="52.8" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                                oXahoMMMMHB&amp;#a</text>
+<text x="14" y="62.2" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                            oXoXohaooMhhHBHHHMa#HXx</text>
+<text x="14" y="71.6" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                         BHHB&amp;BHB&amp;&amp;&amp;BMMhhMHB&amp;hMao&amp;BxX</text>
+<text x="14" y="81.0" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                       &amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;#BMhM#&amp;BHB###&amp;HshMa@@MxB</text>
+<text x="14" y="90.4" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                      ##########BHMMMMMMMMHB#BHMhM#&amp;@&amp;XhB</text>
+<text x="14" y="99.8" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                     #######HMoXxsssssssxxxohB##HHMMM@&amp;oM#</text>
+<text x="14" y="109.2" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                     ##B##Mosi++++iiiii++iisXMB#B&amp;&amp;HH&amp;@#o&amp;</text>
+<text x="14" y="118.60000000000001" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                     ##&amp;&amp;hXrriiiiiirri+!!++issM&amp;&amp;&amp;#&amp;##@@HM</text>
+<text x="14" y="128.0" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                     ###BXi+!!++++!;;;;;:;;+iisH&amp;&amp;&amp;&amp;&amp;&amp;@&amp;Ba</text>
+<text x="14" y="137.4" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                      &amp;&amp;o++;::,::;;+rxohMMas+irXM&amp;&amp;&amp;&amp;&amp;#aMM</text>
+<text x="14" y="146.8" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                      &amp;&amp;XXhMBHo!;!+sohHhhaaXXs+ro#@&amp;&amp;&amp;&amp;XhrX</text>
+<text x="14" y="156.2" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                      B&amp;BhxohBBh;:!oMharH#MHxsirxB@&amp;&amp;&amp;#HBxo&amp;</text>
+<text x="14" y="165.6" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                      #@#!ohXHH!,,;+xMMaooxs!!+iih@@&amp;####B###</text>
+<text x="14" y="175.0" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                     &amp;#&amp;@;irsXX,,:;;;;+ii!:::::+ir@&amp;###&amp;#&amp;###</text>
+<text x="14" y="184.4" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                    #&amp;##@;;++!!:,,::;;;::,,,:;;!ir&amp;#B##&amp;&amp;&amp;###</text>
+<text x="14" y="193.8" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                    ##BB&amp;:;;;;;,:;;!!i+!::::;+iirr#&amp;##&amp;&amp;&amp;&amp;&amp;#</text>
+<text x="14" y="203.20000000000002" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                    ##BB#i:::;+XsxHMar+ii+;;+rsrrr#&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;</text>
+<text x="14" y="212.6" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                    #####H::+xaaXosssxXxssi+irsirr#@&amp;&amp;@@</text>
+<text x="14" y="222.0" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                     #&amp;&amp;&amp;@r:sxXrsssssxXaxsirssrrrsHB@</text>
+<text x="14" y="231.4" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                       #&amp;@H!+riirrsxosiiixrsssssxXaM#</text>
+<text x="14" y="240.8" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                            +r+!iaaoi+!iXosrxxxXoXsB</text>
+<text x="14" y="250.20000000000002" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                             rsrrri+!!ixXXssxXaorriM</text>
+<text x="14" y="259.6" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                              xxiiirsXXhhhhhhhX++is</text>
+<text x="14" y="269.0" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                                ahMMHHHMMhhoxi!;!+i</text>
+<text x="14" y="278.4" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                                 +!i++irsxxi!+;;;;!</text>
+<text x="14" y="287.8" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                                  !:!++++++;::::::;</text>
+<text x="14" y="297.2" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                                  !;;!;!!;:::::::::ix</text>
+<text x="14" y="306.6" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                                  ;:::::::::::::;:+sri+!;:</text>
+<text x="14" y="316.0" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                                 +;::::::::;;;!;+rxsi++!::,::</text>
+<text x="14" y="325.40000000000003" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                          !rs++M@a;;;;;;::;!++ixXsr++!;,,,,.....</text>
+<text x="14" y="334.8" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">                    !!!+irsxisi&amp;@#++++!!!irxXXxsi+!++;,,,,,....,;:</text>
+<text x="14" y="344.2" font-size="8.8" fill="#202630" xml:space="preserve" opacity="1.000">               ;iirirssxXXoixxsMHMXxxxxXoaoXxsi!!!!!:,:,,,,,:!ss;,,,</text>
+<text x="14" y="353.6" font-size="8.8" fill="#202630" xml:space="preserve" opacity="0.854">            !!;rsxxxxxXXXXisXssooooaaaaoXxxsri++++!:;!;:,,:+xo!,,,,,,,</text>
+<text x="14" y="363.0" font-size="8.8" fill="#202630" xml:space="preserve" opacity="0.718">          r!iiixxXXXXoXxs+sXXrrXXXXxxxxxsssi++++++:!ii!::+sax:::::,,:,,</text>
+<text x="14" y="372.40000000000003" font-size="8.8" fill="#202630" xml:space="preserve" opacity="0.591">         ;rssixXXXXooxri+sXoXirsxxxxxxxsri++++++i;;++i!!ixhs:,:::::::::,</text>
+<text x="14" y="381.8" font-size="8.8" fill="#202630" xml:space="preserve" opacity="0.474">       ,!+rxrxXXXoXXsii+sXXXx+rssssxxxrii+++++ii;;+ii++ixMr::,,::;;:::,,,</text>
+<text x="14" y="391.2" font-size="8.8" fill="#202630" xml:space="preserve" opacity="0.368">      :+i!!xsxxXXXXsriixXXXsr+rrssxxsri++!+++ii+;irri+isHr,:::;!!!!;:,,,,,</text>
+<text x="14" y="400.6" font-size="8.8" fill="#202630" xml:space="preserve" opacity="0.272">     :iohoXrXxxxXXxsrixXXxsrrissssssi+++++++iii;!irriisoHr+;!iri!:::::::,,,</text>
+<text x="14" y="410.0" font-size="8.8" fill="#202630" xml:space="preserve" opacity="0.188">   :rXooHhaxXxxxXxxrixXXXsrr+rssssri+++++iiiii!+rsssrsxhMXrssr!::!!;::,,,:,,</text>
+<text x="14" y="419.40000000000003" font-size="8.8" fill="#202630" xml:space="preserve" opacity="0.117">!;ixaaaah#hXXXXXxXxisxXxxsrrrssssri+!!++iiiii!+rssxxsxXHMxxsi!!!!!!+i!::::::</text>
+<text x="14" y="428.8" font-size="8.8" fill="#202630" xml:space="preserve" opacity="0.060">;rrXohhhhHaXXXXXoXisxxXxsrrrssssri++!+iiiiii!+rxXXxsxXoBMxXxxxXXXXXx!,!+!;;;</text>
+<text x="14" y="438.2" font-size="8.8" fill="#202630" xml:space="preserve" opacity="0.019">ixXoohHMMhXXXXXXrisxxxxssrrrrssri+!+iiiiii+;isxoXxsxXXo#hXXXooXxXXs:!rrri+++</text>
 <text x="440" y="54" font-size="21" fill="#24292f" font-weight="700" >hamid@hamidthri</text>
 <path d="M649 48H977" stroke="#d0d7de"/>
 <text x="440" y="89" font-size="16" fill="#814019" >Name</text>
