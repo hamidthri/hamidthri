@@ -1,8 +1,16 @@
 <div align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E97F7&center=true&vCenter=true&width=500&lines=Computer+Vision+%7C+Robotics+%26+Control" alt="Typing SVG" />
+<a href="https://hamidthri.github.io/research/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/profile-light.svg">
+    <img src="assets/profile-dark.svg" width="840" alt="Hamid Taheri, Applied AI Software Engineer working in robotics, computer vision, control, and sim-to-real. ASCII portrait based on his GitHub avatar.">
+  </picture>
+</a>
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/hamiid-taheri/)
   [![Email](https://img.shields.io/badge/Email-Contact-red)](mailto:taheri.hamiid@gmail.com)
+
+  [Research](https://hamidthri.github.io/research/) · [CV](https://hamidthri.github.io/cv/Hamid_Taheri_CV.pdf)
 </div>
 
 ## About Me
