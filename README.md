@@ -1,10 +1,6 @@
 <div align="center">
 <a href="https://hamidthri.github.io/research/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/profile-light.svg">
-    <img src="assets/profile-dark.svg" width="840" alt="Hamid Taheri, Applied AI Software Engineer working in robotics, computer vision, control, and sim-to-real. ASCII portrait based on his GitHub avatar.">
-  </picture>
+  <img src="assets/profile-ascii.svg" width="1000" alt="Hamid Taheri, Applied AI Software Engineer. A character-only portrait beside a terminal-style summary of robotics, computer vision, and control.">
 </a>
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/hamiid-taheri/)
